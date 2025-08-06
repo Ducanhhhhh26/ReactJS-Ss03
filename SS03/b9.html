@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+</head>
+<body>
+    <div class="container" style="max-width:400px;margin:auto;padding:20px;border:1px solid #ccc;border-radius:8px;">
+        <h2>Simple Calculator</h2>
+        <input id="input1" type="text" placeholder="Số 1">
+        <input id="input2" type="text" placeholder="Số 2">
+        <div>
+            <button onclick="calculate('add')">+</button>
+            <button onclick="calculate('subtract')">-</button>
+            <button onclick="calculate('multiply')">*</button>
+            <button onclick="calculate('divide')">/</button>
+            <button onclick="calculate('power')">^</button>
+            <button onclick="calculate('sqrt')">&#8730;</button>
+            <button onclick="calculate('factorial')">!</button>
+        </div>
+        <div id="result" style="margin-top:20px;font-weight:bold;"></div>
+    </div>
+    <script src="b9.js"></script>
+</body>
+</html>
